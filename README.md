@@ -337,7 +337,8 @@ My artistic identity and experimental space for exploring the relationship betwe
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=OrphaWaves&bg_color=05070A&color=8AEA48&line=9B6EFF&point=FFFFFF&area=true&hide_border=true&custom_title=CREATIVE%20FUTURE%20%2F%20ACTIVITY" alt="GitHub contribution activity graph"/>
+<img width="1200" height="360" alt="image" src="https://github.com/user-attachments/assets/6560b836-6a8f-4deb-9149-d0af55dbd3dd" />
+
 
 </div>
 
