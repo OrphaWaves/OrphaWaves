@@ -223,7 +223,8 @@ A creative project focused on shaping and presenting visual ideas and digital wo
 - Visual experimentation.
 - Technology applied to creative work.
 
-<img width="1200" height="360" alt="image" src="https://github.com/user-attachments/assets/b281c850-13f2-436a-a963-7170f3d1e1af" />
+<img width="1200" height="360" alt="image" src="https://github.com/user-attachments/assets/5677dd11-3ed2-40be-aab7-f2652a20f385" />
+
 
 <img src="https://img.shields.io/badge/DOMAIN-CREATIVE%20STUDIO-9B6EFF?style=flat-square&labelColor=101010" alt="Creative studio"/>
 <img src="https://img.shields.io/badge/FOCUS-DIGITAL%20EXPERIENCES-8AEA48?style=flat-square&labelColor=101010" alt="Digital experiences"/>
@@ -249,7 +250,8 @@ A custom-production environment where creative work, digital processes and opera
 - AI-assisted creative and operational processes.
 - Process organization and optimization.
 
-<img width="1200" height="360" alt="image" src="https://github.com/user-attachments/assets/473ae13e-eb1d-4412-a604-3726ca05a94b" />
+<img width="1200" height="360" alt="image" src="https://github.com/user-attachments/assets/59d21273-7678-4356-b944-f75613b3561a" />
+
 
 <img src="https://img.shields.io/badge/DOMAIN-CREATIVE%20PRODUCTION-8AEA48?style=flat-square&labelColor=101010" alt="Creative production"/>
 <img src="https://img.shields.io/badge/FOCUS-WORKFLOW%20AUTOMATION-9B6EFF?style=flat-square&labelColor=101010" alt="Workflow automation"/>
