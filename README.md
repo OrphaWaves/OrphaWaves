@@ -1,183 +1,435 @@
 ## Hi there 👋
 
-<!--
-**OrphaWaves/OrphaWaves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- ================================================= -->
 
-Here are some ideas to get you started:
+<!-- GUILHERME (OrphaWaves) / CREATIVE FUTURE                       -->
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- ================================================= -->
 
+🔭 I’m currently working on …
 
-<!-- ================= HERO ================= -->
+Building creative digital experiences, AI-powered applications and innovative projects that bring technology and creativity together. Currently exploring projects like HUG and AI-driven solutions.
+
+🌱 I’m currently learning …
+
+Artificial Intelligence, AI Agents, Full-Stack Development, Automation with n8n, UI/UX Design and creative coding.
+
+👯 I’m looking to collaborate on …
+
+Creative tech projects, AI-powered applications, experimental digital experiences and ideas that challenge the boundaries between technology and art.
+
+🤔 I’m looking for help with …
+
+Exploring new possibilities in AI development, building scalable products, creative automation and connecting with people who love turning ambitious ideas into reality.
+
+💬 Ask me about …
+
+Artificial Intelligence, Lovable, AI-assisted development, automation, creative technology, digital products and the intersection between music, art and code.
+
+📫 How to reach me:
+
+Let’s connect and build something extraordinary!
+
+Instagram: @Guilherme.Dev
+
+😄 Pronouns:
+
+He/Him
+
+⚡ Fun fact:
+
+I’m an artist at heart and a developer by curiosity. I believe code can be a creative medium, AI can expand human imagination, and the best ideas happen when technology meets art.
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:101010,100:25104A&height=180&section=header&text=GUILHERME&fontSize=58&fontColor=8AEA48&animation=fadeIn&fontAlignY=45&desc=AI%20DEVELOPER%20%7C%20CREATIVE%20TECHNOLOGIST&descSize=14&descColor=FFFFFF&descAlignY=70" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:05070A,50:101510,100:21104A&height=190&section=header&text=GUILHERME&fontSize=64&fontColor=8AEA48&animation=fadeIn&fontAlignY=43&desc=AI%20DEVELOPER%20%2F%20CREATIVE%20TECHNOLOGIST&descSize=14&descColor=FFFFFF&descAlignY=70"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=8AEA48&center=true&vCenter=true&width=600&lines=Building+with+AI.;Turning+ideas+into+digital+experiences.;Technology+meets+creativity.;Exploring+the+future+of+development." />
+<img src="./assets/creative-future-orbit.gif" width="100%"/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=900&color=8AEA48&center=true&vCenter=true&width=650&lines=Building+with+Artificial+Intelligence.;Turning+ideas+into+digital+products.;Technology+meets+creative+expression.;Designing+experiences+beyond+the+ordinary."/>
 
 </div>
 
 ---
 
-<!-- ================= SOCIAL LINKS ================= -->
+<!-- ================= 01 / SOCIAL ================= -->
 
 <div align="center">
 
 <a href="https://github.com/OrphaWaves">
-<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=8AEA48"/>
+
+<img src="https://img.shields.io/badge/GITHUB-ORPHAWAVES-8AEA48?style=for-the-badge&logo=github&logoColor=8AEA48&labelColor=101010"/>
+
 </a>
 
 <a href="https://www.instagram.com/Guilherme.Dev/">
-<img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=8AEA48"/>
+
+<img src="https://img.shields.io/badge/INSTAGRAM-GUILHERME.DEV-9B6EFF?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=101010"/>
+
 </a>
 
 </div>
 
-<br>
+<br/>
 
-<!-- ================= ABOUT ================= -->
+<!-- ================= 02 / ABOUT ================= -->
 
-<img align="right" width="35%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OrphaWaves&layout=compact&theme=transparent&title_color=8AEA48&text_color=FFFFFF&icon_color=8AEA48&border_color=292929&hide_border=false"/>
+## 01 — ABOUT ME
 
-## 01 / ABOUT ME
+<div align="center">
+
+<img src="https://img.shields.io/badge/STATUS-EXPLORING%20THE%20FUTURE-8AEA48?style=flat-square&labelColor=101010"/>
+
+</div>
 
 ### Hello, I'm Guilherme.
 
-I'm an AI Developer and Creative Technologist exploring the intersection between artificial intelligence, software development and digital creativity.
+I'm an AI Developer and Creative Technologist interested in building products where artificial intelligence, software development and creativity meet.
 
-I enjoy transforming ideas into functional products, experimenting with emerging technologies and building experiences that connect technology with people.
+My approach goes beyond writing code. I enjoy understanding problems, designing solutions, experimenting with emerging technologies and transforming ideas into real digital experiences.
+
+I also have an artistic background in electronic music and creative expression, which influences the way I think about technology and product design.
+
+```bash
+
+$ whoami
+
+Guilherme
+
+AI Developer / Creative Technologist
+
+Artist / OrphaWaves
+
+$ current_focus
+
+> Artificial Intelligence
+
+> AI-assisted Development
+
+> Digital Product Engineering
+
+> Automation & Workflows
+
+> Creative Technology
+
+$ mindset
+
+Build ideas.
+
+Experiment with technology.
+
+Create something meaningful.
+
+```
+
+<!-- =========================================================
+     ORPHAWAVES / CREATIVE FUTURE
+     GitHub Profile README
+     Assets are stored in ./assets/
+========================================================= -->
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:05070A,52:101510,100:21104A&height=190&section=header&text=GUILHERME&fontSize=64&fontColor=8AEA48&animation=fadeIn&fontAlignY=43&desc=AI%20DEVELOPER%20%2F%20CREATIVE%20TECHNOLOGIST&descSize=14&descColor=FFFFFF&descAlignY=70" />
+
+<img src="./assets/creative-future-orbit.gif" width="100%" alt="Creative Future animated orbital interface" />
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=900&color=8AEA48&center=true&vCenter=true&width=650&lines=Building+with+Artificial+Intelligence.;Turning+ideas+into+digital+products.;Technology+meets+creative+expression.;Designing+experiences+beyond+the+ordinary." alt="Animated introduction" />
+
+<br/>
+
+<a href="https://github.com/OrphaWaves">
+  <img src="https://img.shields.io/badge/GITHUB-ORPHAWAVES-8AEA48?style=for-the-badge&logo=github&logoColor=8AEA48&labelColor=101010" alt="GitHub"/>
+</a>
+<a href="https://www.instagram.com/Guilherme.Dev/">
+  <img src="https://img.shields.io/badge/INSTAGRAM-GUILHERME.DEV-9B6EFF?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=101010" alt="Instagram"/>
+</a>
+
+</div>
+
+---
+
+## 01 — ABOUT ME
+
+<div align="center">
+  <img src="https://img.shields.io/badge/STATUS-EXPLORING%20THE%20FUTURE-8AEA48?style=flat-square&labelColor=101010" alt="Status: exploring the future"/>
+</div>
+
+### Hello, I'm Guilherme.
+
+I'm an AI Developer and Creative Technologist interested in building products where artificial intelligence, software development and creativity meet.
+
+My approach goes beyond writing code. I enjoy understanding problems, designing solutions, experimenting with emerging technologies and transforming ideas into digital experiences.
+
+I also have an artistic background in electronic music and creative expression. That perspective influences how I think about technology, interfaces and product experiences.
 
 ```bash
 $ whoami
 
 Guilherme — OrphaWaves
+AI Developer / Creative Technologist
+Artist / Music & Creative Technology
 
-$ current_focus
+$ currently_working_on
 
-Artificial Intelligence
-AI-powered applications
-Creative Technology
-Automation & Digital Products
+> AI-powered applications
+> Creative digital experiences
+> HUG Delivery, Obra Studio and other experiments
+
+$ currently_learning
+
+> Artificial Intelligence & AI Agents
+> Full-Stack Development
+> Automation with n8n
+> UI/UX Design & Creative Coding
 
 $ philosophy
 
-Technology should not only solve problems.
-It should create new possibilities.
+Technology is a medium.
+Creativity is the direction.
 ```
 
-<br clear="right"/>
+<div align="center">
+  <img src="https://img.shields.io/badge/THINK-8AEA48?style=flat-square&labelColor=101010" alt="Think"/>
+  <img src="https://img.shields.io/badge/BUILD-9B6EFF?style=flat-square&labelColor=101010" alt="Build"/>
+  <img src="https://img.shields.io/badge/CREATE-8AEA48?style=flat-square&labelColor=101010" alt="Create"/>
+</div>
 
 ---
 
-<!-- ================= TECH STACK ================= -->
+## 02 — TECHNOLOGY STACK
 
-## 02 / TECHNOLOGY STACK
-
-### Tools I use and explore
+### The tools behind my experiments.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,firebase,git,github,figma,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,firebase,git,github,figma,vscode&theme=dark" alt="Technology stack icons"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/AI%20DEVELOPMENT-8AEA48?style=for-the-badge&logo=openai&logoColor=000000"/>
-<img src="https://img.shields.io/badge/LOVABLE-000000?style=for-the-badge&logoColor=8AEA48"/>
-<img src="https://img.shields.io/badge/AUTOMATION-7C3AED?style=for-the-badge&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-8AEA48?style=for-the-badge&labelColor=101010" alt="Artificial Intelligence"/>
+<img src="https://img.shields.io/badge/LOVABLE-9B6EFF?style=for-the-badge&labelColor=101010" alt="Lovable"/>
+<img src="https://img.shields.io/badge/N8N-AUTOMATION-8AEA48?style=for-the-badge&labelColor=101010" alt="n8n automation"/>
+
+</div>
+
+| Area | Focus |
+|---|---|
+| Artificial Intelligence | AI-assisted development, AI agents and intelligent applications |
+| Product Development | Digital products, prototypes and MVPs |
+| Automation | Workflows and business-process automation |
+| Creative Technology | Music, interaction and AI experimentation |
+| Interface Design | UI/UX and digital experiences |
+
+---
+
+## 03 — SELECTED PROJECTS
+
+### Ideas become products. Products become experiences.
+
+<!-- PROJECT 01 / HUG DELIVERY -->
+<div align="center">
+  <img src="./assets/01-hug-delivery.png" width="100%" alt="HUG Delivery project artwork"/>
+</div>
+
+### 01 / HUG Delivery
+
+**Social Commerce × Food Delivery**
+
+A social-first food experience exploring the connection between food discovery, local businesses, content and delivery.
+
+**Project directions**
+- Food and restaurant discovery.
+- Social content around local food businesses.
+- Ordering and delivery experiences.
+- Digital commerce and partner workflows.
+
+<img src="https://img.shields.io/badge/DOMAIN-SOCIAL%20COMMERCE-8AEA48?style=flat-square&labelColor=101010" alt="Social commerce"/>
+<img src="https://img.shields.io/badge/FOCUS-PRODUCT%20EXPERIENCE-9B6EFF?style=flat-square&labelColor=101010" alt="Product experience"/>
+
+<br/>
+
+---
+
+<!-- PROJECT 02 / OBRA STUDIO -->
+<div align="center">
+  <img src="./assets/02-obra-studio.png" width="100%" alt="Obra Studio project artwork"/>
+</div>
+
+### 02 / Obra Studio
+
+**Creative Studio × Digital Experiences**
+
+A creative project focused on shaping and presenting visual ideas and digital work through a distinctive studio identity.
+
+**Project directions**
+- Creative direction and visual language.
+- Digital presentation and experiences.
+- Visual experimentation.
+- Technology applied to creative work.
+
+<img src="https://img.shields.io/badge/DOMAIN-CREATIVE%20STUDIO-9B6EFF?style=flat-square&labelColor=101010" alt="Creative studio"/>
+<img src="https://img.shields.io/badge/FOCUS-DIGITAL%20EXPERIENCES-8AEA48?style=flat-square&labelColor=101010" alt="Digital experiences"/>
+
+<br/>
+
+---
+
+<!-- PROJECT 03 / PATCH LAB CUSTOM -->
+<div align="center">
+  <img src="./assets/03-patch-lab-custom.png" width="100%" alt="Patch Lab Custom project artwork"/>
+</div>
+
+### 03 / Patch Lab Custom
+
+**Creative Production × AI Workflows**
+
+A custom-production environment where creative work, digital processes and operational improvements come together.
+
+**Project directions**
+- Custom patch production.
+- Digital production workflows.
+- AI-assisted creative and operational processes.
+- Process organization and optimization.
+
+<img src="https://img.shields.io/badge/DOMAIN-CREATIVE%20PRODUCTION-8AEA48?style=flat-square&labelColor=101010" alt="Creative production"/>
+<img src="https://img.shields.io/badge/FOCUS-WORKFLOW%20AUTOMATION-9B6EFF?style=flat-square&labelColor=101010" alt="Workflow automation"/>
+
+<br/>
+
+---
+
+<!-- PROJECT 04 / SOCAFÉ -->
+<div align="center">
+  <img src="./assets/04-socafe.png" width="100%" alt="SóCafé project artwork"/>
+</div>
+
+### 04 / SóCafé
+
+**Local Commerce × Breakfast Ecosystem**
+
+A marketplace concept connecting customers with local bakeries, coffee and breakfast businesses.
+
+**Project directions**
+- Local business discovery.
+- Scheduled breakfast orders.
+- Partner and order management.
+- Digital marketplace and loyalty experience.
+
+<img src="https://img.shields.io/badge/DOMAIN-MARKETPLACE-9B6EFF?style=flat-square&labelColor=101010" alt="Marketplace"/>
+<img src="https://img.shields.io/badge/FOCUS-DIGITAL%20COMMERCE-8AEA48?style=flat-square&labelColor=101010" alt="Digital commerce"/>
+
+<br/>
+
+---
+
+<!-- PROJECT 05 / ORPHAWAVES -->
+<div align="center">
+  <img src="./assets/05-orphawaves.png" width="100%" alt="OrphaWaves project artwork"/>
+</div>
+
+### 05 / OrphaWaves
+
+**Music × Artificial Intelligence × Identity**
+
+My artistic identity and experimental space for exploring the relationship between music, technology and creative expression.
+
+**Project directions**
+- Trap and Neo-Jazz.
+- AI-assisted creative experimentation.
+- Interactive artistic experiences.
+- Music and technology integration.
+
+<img src="https://img.shields.io/badge/DOMAIN-MUSIC%20%26%20ART-8AEA48?style=flat-square&labelColor=101010" alt="Music and art"/>
+<img src="https://img.shields.io/badge/FOCUS-CREATIVE%20AI-9B6EFF?style=flat-square&labelColor=101010" alt="Creative AI"/>
+
+---
+
+## 04 — GITHUB ANALYTICS
+
+### A look at my development activity.
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OrphaWaves&theme=github_dark" alt="GitHub profile summary"/>
+
+<br/><br/>
+
+<a href="https://github.com/OrphaWaves">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=OrphaWaves&show_icons=true&hide_border=true&bg_color=05070A&title_color=8AEA48&icon_color=9B6EFF&text_color=FFFFFF&include_all_commits=true" alt="GitHub statistics"/>
+</a>
+<a href="https://github.com/OrphaWaves">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OrphaWaves&layout=compact&hide_border=true&bg_color=05070A&title_color=8AEA48&text_color=FFFFFF" alt="Most used languages"/>
+</a>
+
+<br/><br/>
+
+<img width="100%" src="https://streak-stats.demolab.com?user=OrphaWaves&theme=dark&hide_border=true&background=05070A&ring=8AEA48&fire=9B6EFF&currStreakLabel=8AEA48&sideLabels=FFFFFF&dates=888888" alt="GitHub contribution streak"/>
 
 </div>
 
 ---
 
-<!-- ================= PROJECTS ================= -->
+## 05 — CONTRIBUTION ACTIVITY
 
-## 03 / SELECTED PROJECTS
-
-### Building ideas into products.
-
-<table>
-<tr>
-<td width="50%">
-
-### HUG
-
-**Social Food Experience**
-
-A digital experience combining food discovery, social content and local commerce.
-
-`AI-assisted development` `Product Design`
-
-</td>
-<td width="50%">
-
-### SóCafé
-
-**Local Coffee Ecosystem**
-
-A platform concept connecting customers with local bakeries and breakfast businesses.
-
-`Marketplace` `Automation`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### Patch Art Studio
-
-**Creative Production**
-
-Digital workflows and technology applied to creative production and business processes.
-
-`Creative Technology` `AI`
-
-</td>
-<td width="50%">
-
-### Orpha Waves
-
-**Music × Artificial Intelligence**
-
-Exploring the intersection between music, artificial intelligence and interactive experiences.
-
-`Music` `Creative AI`
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ================= GITHUB STATS ================= -->
-
-## 04 / GITHUB ANALYTICS
+### Every contribution is part of the process.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=OrphaWaves&show_icons=true&theme=transparent&title_color=8AEA48&icon_color=8AEA48&text_color=FFFFFF&border_color=292929&hide_border=false"/>
-
-<img width="49%" src="https://streak-stats.demolab.com?user=OrphaWaves&theme=transparent&ring=8AEA48&fire=7C3AED&currStreakLabel=8AEA48&sideLabels=FFFFFF&dates=777777&border=292929"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=OrphaWaves&bg_color=05070A&color=8AEA48&line=9B6EFF&point=FFFFFF&area=true&hide_border=true&custom_title=CREATIVE%20FUTURE%20%2F%20ACTIVITY" alt="GitHub contribution activity graph"/>
 
 </div>
 
 ---
 
-<!-- ================= ACTIVITY ================= -->
-
-## 05 / CONTRIBUTION ACTIVITY
+## 06 — GITHUB AT A GLANCE
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=OrphaWaves&bg_color=000000&color=8AEA48&line=7C3AED&point=FFFFFF&area=true&hide_border=true"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=OrphaWaves&theme=github_dark" width="100%" alt="GitHub overview statistics"/>
+
+<img src="https://img.shields.io/badge/IDENTITY-CREATIVE%20FUTURE-8AEA48?style=for-the-badge&labelColor=101010" alt="Creative Future identity"/>
+
+</div>
+
+---
+
+## 07 — BUILD PHILOSOPHY
+
+<div align="center">
+
+<img src="./assets/creative-future-orbit.gif" width="100%" alt="Creative Future orbital animation"/>
+
+### Technology is a medium. Creativity is the direction.
+
+I believe the most interesting things happen when different disciplines connect.
+
+**Software can be art.**  
+**Artificial intelligence can be a creative instrument.**  
+**Ideas can become products.**
+
+The future is something we build.
+
+</div>
+
+---
+
+## 08 — LET'S CONNECT
+
+### Have an idea? Let's make it real.
+
+<div align="center">
+
+<a href="https://github.com/OrphaWaves">
+  <img src="https://img.shields.io/badge/GITHUB-ORPHAWAVES-8AEA48?style=for-the-badge&logo=github&logoColor=8AEA48&labelColor=101010" alt="GitHub profile"/>
+</a>
+<a href="https://www.instagram.com/Guilherme.Dev/">
+  <img src="https://img.shields.io/badge/INSTAGRAM-GUILHERME.DEV-9B6EFF?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=101010" alt="Instagram profile"/>
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=8AEA48&center=true&vCenter=true&width=550&lines=LET'S+BUILD+THE+FUTURE.;IDEAS+INTO+REALITY.;CREATIVITY+MEETS+TECHNOLOGY." alt="Animated closing message"/>
 
 </div>
 
@@ -187,254 +439,13 @@ Exploring the intersection between music, artificial intelligence and interactiv
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8AEA48,100:7C3AED&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8AEA48,50:101010,100:9B6EFF&height=130&section=footer" alt="Creative Future footer"/>
 
-### CREATIVITY IS THE INTERFACE OF THE FUTURE.
-
-**Guilherme · OrphaWaves**
-
-`AI × DEVELOPMENT × CREATIVITY`
-
-</div>
-
-
-<!-- ================= PROJECT SHOWCASE ================= -->
-
-## 06 / PROJECT ARCHITECTURE
-
-<div align="center">
-
-<img src="./assets/creative-future-orbit.gif" width="100%" />
-
-</div>
-
-### Selected experiments. Real-world ideas.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>01 / HUG</h3>
-
-**Social Commerce Platform**
-
-A social-first food platform connecting people, restaurants and delivery experiences.
-
-`PRODUCT DESIGN` `AI` `LOVABLE`
-
-</td>
-<td width="50%" valign="top">
-
-<h3>02 / SÓCAFÉ</h3>
-
-**Local Commerce**
-
-An ecosystem designed to connect local bakeries, breakfast and coffee businesses with customers.
-
-`MARKETPLACE` `FIREBASE` `AUTOMATION`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>03 / PATCH ART</h3>
-
-**Creative Production Systems**
-
-Exploring AI-powered workflows, digital production and business automation.
-
-`AI WORKFLOWS` `OPERATIONS`
-
-</td>
-<td width="50%" valign="top">
-
-<h3>04 / ORPHA WAVES</h3>
-
-**Creative Technology & Music**
-
-An artistic project exploring the relationship between sound, artificial intelligence and interactive experiences.
-
-`MUSIC` `GENERATIVE AI`
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ================= GITHUB AT A GLANCE ================= -->
-
-## 07 / GITHUB AT A GLANCE
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OrphaWaves&theme=github_dark" width="100%" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=OrphaWaves&theme=github_dark" width="49%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=OrphaWaves&theme=github_dark&utcOffset=-3" width="49%" />
-
-</div>
-
----
-
-<!-- ================= TOOLKIT ================= -->
-
-## 08 / THE TOOLKIT
-
-### The tools I reach for.
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,python,nodejs,firebase,git,github,figma,vscode&theme=dark" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/AI-8AEA48?style=flat-square&labelColor=101010"/>
-<img src="https://img.shields.io/badge/LOVABLE-8AEA48?style=flat-square&labelColor=101010"/>
-<img src="https://img.shields.io/badge/N8N-8AEA48?style=flat-square&labelColor=101010"/>
-<img src="https://img.shields.io/badge/AUTOMATION-7C3AED?style=flat-square&labelColor=101010"/>
-
-</div>
-
----
-
-
-<!-- ================= PROJECT SHOWCASE ================= -->
-
-## 06 / PROJECT ARCHITECTURE
-
-<div align="center">
-
-<img src="./assets/creative-future-orbit.gif" width="100%" />
-
-</div>
-
-### Selected experiments. Real-world ideas.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>01 / HUG</h3>
-
-**Social Commerce Platform**
-
-A social-first food platform connecting people, restaurants and delivery experiences.
-
-`PRODUCT DESIGN` `AI` `LOVABLE`
-
-</td>
-<td width="50%" valign="top">
-
-<h3>02 / SÓCAFÉ</h3>
-
-**Local Commerce**
-
-An ecosystem designed to connect local bakeries, breakfast and coffee businesses with customers.
-
-`MARKETPLACE` `FIREBASE` `AUTOMATION`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>03 / PATCH ART</h3>
-
-**Creative Production Systems**
-
-Exploring AI-powered workflows, digital production and business automation.
-
-`AI WORKFLOWS` `OPERATIONS`
-
-</td>
-<td width="50%" valign="top">
-
-<h3>04 / ORPHA WAVES</h3>
-
-**Creative Technology & Music**
-
-An artistic project exploring the relationship between sound, artificial intelligence and interactive experiences.
-
-`MUSIC` `GENERATIVE AI`
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ================= GITHUB AT A GLANCE ================= -->
-
-## 07 / GITHUB AT A GLANCE
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OrphaWaves&theme=github_dark" width="100%" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=OrphaWaves&theme=github_dark" width="49%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=OrphaWaves&theme=github_dark&utcOffset=-3" width="49%" />
-
-</div>
-
----
-
-<!-- ================= TOOLKIT ================= -->
-
-## 08 / THE TOOLKIT
-
-### The tools I reach for.
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,python,nodejs,firebase,git,github,figma,vscode&theme=dark" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/AI-8AEA48?style=flat-square&labelColor=101010"/>
-<img src="https://img.shields.io/badge/LOVABLE-8AEA48?style=flat-square&labelColor=101010"/>
-<img src="https://img.shields.io/badge/N8N-8AEA48?style=flat-square&labelColor=101010"/>
-<img src="https://img.shields.io/badge/AUTOMATION-7C3AED?style=flat-square&labelColor=101010"/>
-
-</div>
-
----
-
-<!-- ================= CONNECT ================= -->
-
-## 09 / CONNECT
-
-### Let's build something worth exploring.
-
-<div align="center">
-
-<a href="https://github.com/OrphaWaves">
-<img src="https://img.shields.io/badge/GITHUB-ORPHAWAVES-8AEA48?style=for-the-badge&logo=github&logoColor=8AEA48&labelColor=101010"/>
-</a>
-
-<a href="https://www.instagram.com/Guilherme.Dev/">
-<img src="https://img.shields.io/badge/INSTAGRAM-GUILHERME.DEV-8AEA48?style=for-the-badge&logo=instagram&logoColor=8AEA48&labelColor=101010"/>
-</a>
-
-</div>
-
----
-
-<!-- ================= ANIMATED FOOTER ================= -->
-
-<div align="center">
-
-<img src="./assets/creative-future-orbit.gif" width="100%" />
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=8AEA48&center=true&vCenter=true&width=500&lines=CREATIVE+FUTURE.;BUILDING+BEYOND+THE+ORDINARY.;AI+%C3%97+DEVELOPMENT+%C3%97+CREATIVITY." />
+<sub>GUILHERME · ORPHAWAVES · CREATIVE FUTURE</sub>
 
 <br/>
 
 <sub>Designed with curiosity. Built with technology.</sub>
 
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8AEA48,100:7C3AED&height=100&section=footer"/>
-
 </div>
+ 
