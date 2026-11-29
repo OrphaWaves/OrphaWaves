@@ -232,6 +232,10 @@ Creativity is the direction.
 
 ### 01 / HUG Delivery
 
+<img src="https://img.shields.io/badge/FOCUS-PRODUCT%20EXPERIENCE-9B6EFF?style=flat-square&labelColor=101010" alt="Product experience"<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/027fe14b-24e4-413f-9174-3d1365168605" />
+/>
+
+
 **Social Commerce × Food Delivery**
 
 A social-first food experience exploring the connection between food discovery, local businesses, content and delivery.
@@ -252,8 +256,9 @@ A social-first food experience exploring the connection between food discovery, 
 
 <!-- PROJECT 02 / OBRA STUDIO -->
 <div align="center">
-  <img src="./assets/02-obra-studio.png" width="100%" alt="Obra Studio project artwork"/>
-</div>
+  <img src="./assets/02-obra-studio.png" width="100%" 
+       
+
 
 ### 02 / Obra Studio
 
