@@ -386,7 +386,7 @@ The future is something we build.
   <img src="https://img.shields.io/badge/GITHUB-ORPHAWAVES-8AEA48?style=for-the-badge&logo=github&logoColor=8AEA48&labelColor=101010" alt="GitHub profile"/>
 </a>
 <a href="https://www.instagram.com/Guilherme.Dev/">
-  <img src="https://img.shields.io/badge/INSTAGRAM-GUILHERME.DEV-9B6EFF?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=101010" alt="Instagram profile"/>
+  <img src="https://img.shields.io/badge/INSTAGRAM-orphawaves-9B6EFF?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=101010" alt="Instagram profile"/>
 </a>
 
 <br/><br/>
@@ -403,7 +403,7 @@ The future is something we build.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8AEA48,50:101010,100:9B6EFF&height=130&section=footer" alt="Creative Future footer"/>
 
-<sub>GUILHERME · ORPHAWAVES · CREATIVE FUTURE</sub>
+<sub> · ORPHAWAVES · CREATIVE FUTURE</sub>
 
 <br/>
 
