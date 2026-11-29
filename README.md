@@ -30,7 +30,7 @@ Artificial Intelligence, Lovable, AI-assisted development, automation, creative 
 
 Let’s connect and build something extraordinary!
 
-Instagram: @Guilherme.Dev
+Instagram: @orphawaves
 
 😄 Pronouns:
 
