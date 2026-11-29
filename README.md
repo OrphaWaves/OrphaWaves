@@ -256,11 +256,12 @@ A social-first food experience exploring the connection between food discovery, 
 
 <!-- PROJECT 02 / OBRA STUDIO -->
 <div align="center">
-  <img src="./assets/02-obra-studio.png" width="100%" 
+  <img <img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/90b4cf21-ff37-42bf-ba4e-0d0a211da382" />
+
        
 
 
-### 02 / Obra Studio
+### 02 / OBRA STUDIO
 
 **Creative Studio × Digital Experiences**
 
@@ -281,8 +282,8 @@ A creative project focused on shaping and presenting visual ideas and digital wo
 
 <!-- PROJECT 03 / PATCH LAB CUSTOM -->
 <div align="center">
-  <img src="./assets/03-patch-lab-custom.png" width="100%" alt="Patch Lab Custom project artwork"/>
-</div>
+  <img <img width="827" height="825" alt="image" src="https://github.com/user-attachments/assets/cebc60bf-30ea-4a4a-b6d8-6c62e968e1dd" />
+
 
 ### 03 / Patch Lab Custom
 
@@ -305,8 +306,8 @@ A custom-production environment where creative work, digital processes and opera
 
 <!-- PROJECT 04 / SOCAFÉ -->
 <div align="center">
-  <img src="./assets/04-socafe.png" width="100%" alt="SóCafé project artwork"/>
-</div>
+  <img <img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/dfbc2c9b-df70-4237-87ef-7b0e50943bc6" />
+
 
 ### 04 / SóCafé
 
@@ -329,8 +330,8 @@ A marketplace concept connecting customers with local bakeries, coffee and break
 
 <!-- PROJECT 05 / ORPHAWAVES -->
 <div align="center">
-  <img src="./assets/05-orphawaves.png" width="100%" alt="OrphaWaves project artwork"/>
-</div>
+  <img <img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/dccdf2b8-3ed6-44fd-b54b-ae57b52455f5" />
+
 
 ### 05 / OrphaWaves
 
@@ -349,7 +350,7 @@ My artistic identity and experimental space for exploring the relationship betwe
 
 ---
 
-## 04 — GITHUB ANALYTICS
+### 01 — GITHUB ANALYTICS
 
 ### A look at my development activity.
 
@@ -374,7 +375,7 @@ My artistic identity and experimental space for exploring the relationship betwe
 
 ---
 
-## 05 — CONTRIBUTION ACTIVITY
+### 02 — CONTRIBUTION ACTIVITY
 
 ### Every contribution is part of the process.
 
@@ -386,7 +387,7 @@ My artistic identity and experimental space for exploring the relationship betwe
 
 ---
 
-## 06 — GITHUB AT A GLANCE
+### 03 — GITHUB AT A GLANCE
 
 <div align="center">
 
@@ -398,7 +399,7 @@ My artistic identity and experimental space for exploring the relationship betwe
 
 ---
 
-## 07 — BUILD PHILOSOPHY
+### 04 — BUILD PHILOSOPHY
 
 <div align="center">
 
@@ -418,7 +419,7 @@ The future is something we build.
 
 ---
 
-## 08 — LET'S CONNECT
+### 05 — LET'S CONNECT
 
 ### Have an idea? Let's make it real.
 
