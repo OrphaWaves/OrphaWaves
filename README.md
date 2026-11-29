@@ -348,8 +348,6 @@ My artistic identity and experimental space for exploring the relationship betwe
 
 <div align="center">
 
-<img src="./assets/creative-future-orbit.gif" width="100%" alt="Creative Future orbital animation"/>
-
 ### Technology is a medium. Creativity is the direction.
 
 I believe the most interesting things happen when different disciplines connect.
