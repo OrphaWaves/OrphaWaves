@@ -229,9 +229,6 @@ Creativity is the direction.
 
 <!-- PROJECT 01 / HUG DELIVERY -->
 <div align="center">
-  <img src=".<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/5d777e63-05ca-43a1-a4e2-bef249ff0c86" />
-width="100%" alt="HUG Delivery project artwork"/>
-</div>
 
 ### 01 / HUG Delivery
 
@@ -245,7 +242,7 @@ A social-first food experience exploring the connection between food discovery, 
 - Ordering and delivery experiences.
 - Digital commerce and partner workflows.
 
-src="https://img.shields.io/badge/DOMAIN-SOCIAL%20COMMERCE-8AEA48?style=flat-square&labelColor=101010" alt="Social commerce"/><img width="1200" height="360" alt="image" src="https://github.com/user-attachments/assets/6f728cf4-017a-44d4-9577-08395e05d978" />
+<img width="1200" height="360" alt="image" src="https://github.com/user-attachments/assets/6f728cf4-017a-44d4-9577-08395e05d978" />
 
 <img src="https://img.shields.io/badge/FOCUS-PRODUCT%20EXPERIENCE-9B6EFF?style=flat-square&labelColor=101010" alt="Product experience"/>
 
