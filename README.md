@@ -62,7 +62,7 @@ I’m an artist at heart and a developer by curiosity. I believe code can be a c
 
 </a>
 
-<a href="https://www.instagram.com/Guilherme.Dev/">
+<a href="https://www.instagram.com/orphawaves/">
 
 <img src="https://img.shields.io/badge/INSTAGRAM-GUILHERME.DEV-9B6EFF?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=101010"/>
 
