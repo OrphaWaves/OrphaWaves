@@ -170,7 +170,7 @@ Creativity is the direction
 <div align="center">
   <img src="https://img.shields.io/badge/STATUS-EXPLORING%20THE%20FUTURE-8AEA48?style=flat-square&labelColor=101010" alt="Status: exploring the future"/>
 </div>
-
+.
 ```
 
 <div align="center">
