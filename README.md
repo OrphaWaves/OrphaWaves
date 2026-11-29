@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi There 👋
 
 <!-- ================================================= -->
 
@@ -29,8 +29,6 @@ Artificial Intelligence, Lovable, AI-assisted development, automation, creative 
 📫 How to reach me:
 
 Let’s connect and build something extraordinary!
-
-Instagram: @orphawaves
 
 😄 Pronouns:
 
