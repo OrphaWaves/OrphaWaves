@@ -165,22 +165,6 @@ Creativity is the direction
 
 ---
 
-## 01 — ABOUT ME
-
-<div align="center">
-  <img src="https://img.shields.io/badge/STATUS-EXPLORING%20THE%20FUTURE-8AEA48?style=flat-square&labelColor=101010" alt="Status: exploring the future"/>
-</div>
-.
-```
-
-<div align="center">
-  <img src="https://img.shields.io/badge/THINK-8AEA48?style=flat-square&labelColor=101010" alt="Think"/>
-  <img src="https://img.shields.io/badge/BUILD-9B6EFF?style=flat-square&labelColor=101010" alt="Build"/>
-  <img src="https://img.shields.io/badge/CREATE-8AEA48?style=flat-square&labelColor=101010" alt="Create"/>
-</div>
-
----
-
 ## 02 — TECHNOLOGY STACK
 
 ### The tools behind my experiments.
