@@ -126,18 +126,11 @@ Creativity is the direction
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:05070A,52:101510,100:21104A&height=190&section=header&text=GUILHERME&fontSize=64&fontColor=8AEA48&animation=fadeIn&fontAlignY=43&desc=AI%20DEVELOPER%20%2F%20CREATIVE%20TECHNOLOGIST&descSize=14&descColor=FFFFFF&descAlignY=70" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:05070A,52:101510,100:21104A&height=190&section=header&text=It’s Me&fontSize=64&fontColor=8AEA48&animation=fadeIn&fontAlignY=43&desc=AI%20DEVELOPER%20%2F%20CREATIVE%20TECHNOLOGIST&descSize=14&descColor=FFFFFF&descAlignY=70" />
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=900&color=8AEA48&center=true&vCenter=true&width=650&lines=Building+with+Artificial+Intelligence.;Turning+ideas+into+digital+products.;Technology+meets+creative+expression.;Designing+experiences+beyond+the+ordinary." alt="Animated introduction" />
 
 <br/>
-
-<a href="https://github.com/OrphaWaves">
-  <img src="https://img.shields.io/badge/GITHUB-ORPHAWAVES-8AEA48?style=for-the-badge&logo=github&logoColor=8AEA48&labelColor=101010" alt="GitHub"/>
-</a>
-<a href="https://www.instagram.com/orphawaves/">
-  <img src="https://img.shields.io/badge/INSTAGRAM-orphawaves-9B6EFF?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=101010" alt="Instagram"/>
-</a>
 
 </div>
 
