@@ -196,3 +196,245 @@ Exploring the intersection between music, artificial intelligence and interactiv
 `AI × DEVELOPMENT × CREATIVITY`
 
 </div>
+
+
+<!-- ================= PROJECT SHOWCASE ================= -->
+
+## 06 / PROJECT ARCHITECTURE
+
+<div align="center">
+
+<img src="./assets/creative-future-orbit.gif" width="100%" />
+
+</div>
+
+### Selected experiments. Real-world ideas.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>01 / HUG</h3>
+
+**Social Commerce Platform**
+
+A social-first food platform connecting people, restaurants and delivery experiences.
+
+`PRODUCT DESIGN` `AI` `LOVABLE`
+
+</td>
+<td width="50%" valign="top">
+
+<h3>02 / SÓCAFÉ</h3>
+
+**Local Commerce**
+
+An ecosystem designed to connect local bakeries, breakfast and coffee businesses with customers.
+
+`MARKETPLACE` `FIREBASE` `AUTOMATION`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>03 / PATCH ART</h3>
+
+**Creative Production Systems**
+
+Exploring AI-powered workflows, digital production and business automation.
+
+`AI WORKFLOWS` `OPERATIONS`
+
+</td>
+<td width="50%" valign="top">
+
+<h3>04 / ORPHA WAVES</h3>
+
+**Creative Technology & Music**
+
+An artistic project exploring the relationship between sound, artificial intelligence and interactive experiences.
+
+`MUSIC` `GENERATIVE AI`
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ================= GITHUB AT A GLANCE ================= -->
+
+## 07 / GITHUB AT A GLANCE
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OrphaWaves&theme=github_dark" width="100%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=OrphaWaves&theme=github_dark" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=OrphaWaves&theme=github_dark&utcOffset=-3" width="49%" />
+
+</div>
+
+---
+
+<!-- ================= TOOLKIT ================= -->
+
+## 08 / THE TOOLKIT
+
+### The tools I reach for.
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,python,nodejs,firebase,git,github,figma,vscode&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/AI-8AEA48?style=flat-square&labelColor=101010"/>
+<img src="https://img.shields.io/badge/LOVABLE-8AEA48?style=flat-square&labelColor=101010"/>
+<img src="https://img.shields.io/badge/N8N-8AEA48?style=flat-square&labelColor=101010"/>
+<img src="https://img.shields.io/badge/AUTOMATION-7C3AED?style=flat-square&labelColor=101010"/>
+
+</div>
+
+---
+
+
+<!-- ================= PROJECT SHOWCASE ================= -->
+
+## 06 / PROJECT ARCHITECTURE
+
+<div align="center">
+
+<img src="./assets/creative-future-orbit.gif" width="100%" />
+
+</div>
+
+### Selected experiments. Real-world ideas.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>01 / HUG</h3>
+
+**Social Commerce Platform**
+
+A social-first food platform connecting people, restaurants and delivery experiences.
+
+`PRODUCT DESIGN` `AI` `LOVABLE`
+
+</td>
+<td width="50%" valign="top">
+
+<h3>02 / SÓCAFÉ</h3>
+
+**Local Commerce**
+
+An ecosystem designed to connect local bakeries, breakfast and coffee businesses with customers.
+
+`MARKETPLACE` `FIREBASE` `AUTOMATION`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>03 / PATCH ART</h3>
+
+**Creative Production Systems**
+
+Exploring AI-powered workflows, digital production and business automation.
+
+`AI WORKFLOWS` `OPERATIONS`
+
+</td>
+<td width="50%" valign="top">
+
+<h3>04 / ORPHA WAVES</h3>
+
+**Creative Technology & Music**
+
+An artistic project exploring the relationship between sound, artificial intelligence and interactive experiences.
+
+`MUSIC` `GENERATIVE AI`
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ================= GITHUB AT A GLANCE ================= -->
+
+## 07 / GITHUB AT A GLANCE
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OrphaWaves&theme=github_dark" width="100%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=OrphaWaves&theme=github_dark" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=OrphaWaves&theme=github_dark&utcOffset=-3" width="49%" />
+
+</div>
+
+---
+
+<!-- ================= TOOLKIT ================= -->
+
+## 08 / THE TOOLKIT
+
+### The tools I reach for.
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,python,nodejs,firebase,git,github,figma,vscode&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/AI-8AEA48?style=flat-square&labelColor=101010"/>
+<img src="https://img.shields.io/badge/LOVABLE-8AEA48?style=flat-square&labelColor=101010"/>
+<img src="https://img.shields.io/badge/N8N-8AEA48?style=flat-square&labelColor=101010"/>
+<img src="https://img.shields.io/badge/AUTOMATION-7C3AED?style=flat-square&labelColor=101010"/>
+
+</div>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+## 09 / CONNECT
+
+### Let's build something worth exploring.
+
+<div align="center">
+
+<a href="https://github.com/OrphaWaves">
+<img src="https://img.shields.io/badge/GITHUB-ORPHAWAVES-8AEA48?style=for-the-badge&logo=github&logoColor=8AEA48&labelColor=101010"/>
+</a>
+
+<a href="https://www.instagram.com/Guilherme.Dev/">
+<img src="https://img.shields.io/badge/INSTAGRAM-GUILHERME.DEV-8AEA48?style=for-the-badge&logo=instagram&logoColor=8AEA48&labelColor=101010"/>
+</a>
+
+</div>
+
+---
+
+<!-- ================= ANIMATED FOOTER ================= -->
+
+<div align="center">
+
+<img src="./assets/creative-future-orbit.gif" width="100%" />
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=8AEA48&center=true&vCenter=true&width=500&lines=CREATIVE+FUTURE.;BUILDING+BEYOND+THE+ORDINARY.;AI+%C3%97+DEVELOPMENT+%C3%97+CREATIVITY." />
+
+<br/>
+
+<sub>Designed with curiosity. Built with technology.</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8AEA48,100:7C3AED&height=100&section=footer"/>
+
+</div>
