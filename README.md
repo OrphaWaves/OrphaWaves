@@ -118,6 +118,24 @@ Experiment with technology.
 
 Create something meaningful.
 
+$ currently_working_on
+
+> AI-powered applications
+> Creative digital experiences
+> HUG Delivery, Obra Studio and other experiments
+
+$ currently_learning
+
+> Artificial Intelligence & AI Agents
+> Full-Stack Development
+> Automation with n8n
+> UI/UX Design & Creative Coding
+
+$ philosophy
+
+Technology is a medium.
+Creativity is the direction
+
 ```
 
 <!-- =========================================================
@@ -153,38 +171,6 @@ Create something meaningful.
   <img src="https://img.shields.io/badge/STATUS-EXPLORING%20THE%20FUTURE-8AEA48?style=flat-square&labelColor=101010" alt="Status: exploring the future"/>
 </div>
 
-### Hello, I'm Guilherme.
-
-I'm an AI Developer and Creative Technologist interested in building products where artificial intelligence, software development and creativity meet.
-
-My approach goes beyond writing code. I enjoy understanding problems, designing solutions, experimenting with emerging technologies and transforming ideas into digital experiences.
-
-I also have an artistic background in electronic music and creative expression. That perspective influences how I think about technology, interfaces and product experiences.
-
-```bash
-$ whoami
-
-Guilherme — OrphaWaves
-AI Developer / Creative Technologist
-Artist / Music & Creative Technology
-
-$ currently_working_on
-
-> AI-powered applications
-> Creative digital experiences
-> HUG Delivery, Obra Studio and other experiments
-
-$ currently_learning
-
-> Artificial Intelligence & AI Agents
-> Full-Stack Development
-> Automation with n8n
-> UI/UX Design & Creative Coding
-
-$ philosophy
-
-Technology is a medium.
-Creativity is the direction.
 ```
 
 <div align="center">
