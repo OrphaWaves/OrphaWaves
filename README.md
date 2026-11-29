@@ -325,6 +325,8 @@ A marketplace concept connecting customers with local bakeries, coffee and break
 - Partner and order management.
 - Digital marketplace and loyalty experience.
 
+<img width="1200" height="360" alt="image" src="https://github.com/user-attachments/assets/97b16a65-8e60-4cb9-92a0-9dd6679aeaec" />
+
 <img src="https://img.shields.io/badge/DOMAIN-MARKETPLACE-9B6EFF?style=flat-square&labelColor=101010" alt="Marketplace"/>
 <img src="https://img.shields.io/badge/FOCUS-DIGITAL%20COMMERCE-8AEA48?style=flat-square&labelColor=101010" alt="Digital commerce"/>
 
