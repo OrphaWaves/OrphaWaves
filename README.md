@@ -140,7 +140,7 @@ Creativity is the direction
   <img src="https://img.shields.io/badge/GITHUB-ORPHAWAVES-8AEA48?style=for-the-badge&logo=github&logoColor=8AEA48&labelColor=101010" alt="GitHub"/>
 </a>
 <a href="https://www.instagram.com/orphawaves/">
-  <img src="https://img.shields.io/badge/INSTAGRAM-GUILHERME.DEV-9B6EFF?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=101010" alt="Instagram"/>
+  <img src="https://img.shields.io/badge/INSTAGRAM-orphawaves-9B6EFF?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=101010" alt="Instagram"/>
 </a>
 
 </div>
@@ -180,7 +180,7 @@ Creativity is the direction
 <!-- PROJECT 01 / HUG DELIVERY -->
 <div align="center">
 
-### 01 / HUG Delivery
+###  HUG Delivery
 
 <img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/027fe14b-24e4-413f-9174-3d1365168605" />
 
@@ -211,7 +211,7 @@ A social-first food experience exploring the connection between food discovery, 
        
 
 
-### 02 / OBRA STUDIO
+### OBRA STUDIO
 
 **Creative Studio × Digital Experiences**
 
@@ -237,7 +237,7 @@ A creative project focused on shaping and presenting visual ideas and digital wo
   <img <img width="827" height="825" alt="image" src="https://github.com/user-attachments/assets/cebc60bf-30ea-4a4a-b6d8-6c62e968e1dd" />
 
 
-### 03 / Patch Lab Custom
+### Patch Lab Custom
 
 **Creative Production × AI Workflows**
 
@@ -263,7 +263,7 @@ A custom-production environment where creative work, digital processes and opera
   <img <img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/dfbc2c9b-df70-4237-87ef-7b0e50943bc6" />
 
 
-### 04 / SóCafé
+### SóCafé
 
 **Local Commerce × Breakfast Ecosystem**
 
@@ -289,7 +289,7 @@ A marketplace concept connecting customers with local bakeries, coffee and break
   <img <img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/dccdf2b8-3ed6-44fd-b54b-ae57b52455f5" />
 
 
-### 05 / OrphaWaves
+### OrphaWaves
 
 **Music × Artificial Intelligence × Identity**
 
@@ -343,7 +343,7 @@ My artistic identity and experimental space for exploring the relationship betwe
 
 ---
 
-### 03 — GITHUB AT A GLANCE
+### GITHUB AT A GLANCE
 
 <div align="center">
 
@@ -355,7 +355,7 @@ My artistic identity and experimental space for exploring the relationship betwe
 
 ---
 
-### 04 — BUILD PHILOSOPHY
+### BUILD PHILOSOPHY
 
 <div align="center">
 
