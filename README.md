@@ -299,6 +299,8 @@ A custom-production environment where creative work, digital processes and opera
 - AI-assisted creative and operational processes.
 - Process organization and optimization.
 
+<img width="1200" height="360" alt="image" src="https://github.com/user-attachments/assets/473ae13e-eb1d-4412-a604-3726ca05a94b" />
+
 <img src="https://img.shields.io/badge/DOMAIN-CREATIVE%20PRODUCTION-8AEA48?style=flat-square&labelColor=101010" alt="Creative production"/>
 <img src="https://img.shields.io/badge/FOCUS-WORKFLOW%20AUTOMATION-9B6EFF?style=flat-square&labelColor=101010" alt="Workflow automation"/>
 
