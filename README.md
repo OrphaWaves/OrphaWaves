@@ -196,7 +196,7 @@ A social-first food experience exploring the connection between food discovery, 
 - Ordering and delivery experiences.
 - Digital commerce and partner workflows.
 
-<img width="1200" height="360" alt="image" src="https://github.com/user-attachments/assets/6f728cf4-017a-44d4-9577-08395e05d978" />
+<img width="1200" height="360" alt="image" src="https://github.com/user-attachments/assets/28067856-c75a-4564-8407-607b49e7d820" />
 
 <img src="https://img.shields.io/badge/FOCUS-PRODUCT%20EXPERIENCE-9B6EFF?style=flat-square&labelColor=101010" alt="Product experience"/>
 
