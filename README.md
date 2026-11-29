@@ -141,7 +141,7 @@ Create something meaningful.
 <a href="https://github.com/OrphaWaves">
   <img src="https://img.shields.io/badge/GITHUB-ORPHAWAVES-8AEA48?style=for-the-badge&logo=github&logoColor=8AEA48&labelColor=101010" alt="GitHub"/>
 </a>
-<a href="https://www.instagram.com/Guilherme.Dev/">
+<a href="https://www.instagram.com/orphawaves/">
   <img src="https://img.shields.io/badge/INSTAGRAM-GUILHERME.DEV-9B6EFF?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=101010" alt="Instagram"/>
 </a>
 
