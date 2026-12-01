@@ -306,9 +306,6 @@ My artistic identity and experimental space for exploring the relationship betwe
 
 <a href="https://github.com/OrphaWaves">
 
-</a>
-
-<br/>
 
 <img width="100%" src="https://streak-stats.demolab.com?user=OrphaWaves&theme=dark&hide_border=true&background=05070A&ring=8AEA48&fire=9B6EFF&currStreakLabel=8AEA48&sideLabels=FFFFFF&dates=888888" alt="GitHub contribution streak"/>
 
