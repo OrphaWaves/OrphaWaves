@@ -304,8 +304,6 @@ My artistic identity and experimental space for exploring the relationship betwe
 
 <br/><br/>
 
-<a href="https://github.com/OrphaWaves">
-
 <a href="https://github.com/orphawaves">
 
 <a href="https://github.com/OrphaWaves">
