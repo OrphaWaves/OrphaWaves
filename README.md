@@ -306,10 +306,8 @@ My artistic identity and experimental space for exploring the relationship betwe
 
 <a href="https://github.com/OrphaWaves">
 
-
 <a href="https://github.com/orphawaves">
 
-    
 <a href="https://github.com/OrphaWaves">
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OrphaWaves&layout=compact&hide_border=true&bg_color=05070A&title_color=8AEA48&text_color=FFFFFF" alt="Most used languages"/>
 </a>
