@@ -305,13 +305,29 @@ My artistic identity and experimental space for exploring the relationship betwe
 <br/><br/>
 
 <a href="https://github.com/OrphaWaves">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=OrphaWaves&show_icons=true&hide_border=true&bg_color=05070A&title_color=8AEA48&icon_color=9B6EFF&text_color=FFFFFF&include_all_commits=true" alt="GitHub statistics"/>
-</a>
+  p align="center">
+
+  <a href="https://github.com/orphawaves">
+
+    <img
+
+      src="https://github-readme-stats.vercel.app/api?username=orphawaves&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&border_color=30363D&bg_color=0D1117&title_color=2F81F7&icon_color=8AEA48&text_color=8B949E&ring_color=8AEA48"
+
+      width="100%"
+
+      alt="GitHub Statistics"
+
+    />
+
+  </a>
+
+</p>
+
 <a href="https://github.com/OrphaWaves">
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OrphaWaves&layout=compact&hide_border=true&bg_color=05070A&title_color=8AEA48&text_color=FFFFFF" alt="Most used languages"/>
 </a>
 
-<br/><br/>
+<br/>
 
 <img width="100%" src="https://streak-stats.demolab.com?user=OrphaWaves&theme=dark&hide_border=true&background=05070A&ring=8AEA48&fire=9B6EFF&currStreakLabel=8AEA48&sideLabels=FFFFFF&dates=888888" alt="GitHub contribution streak"/>
 
