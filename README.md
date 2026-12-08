@@ -373,11 +373,12 @@ The future is something we build.
 <a href="https://github.com/OrphaWaves">
   <img src="https://img.shields.io/badge/GITHUB-ORPHAWAVES-8AEA48?style=for-the-badge&logo=github&logoColor=8AEA48&labelColor=101010" alt="GitHub profile"/>
 </a>
-<a href="https://www.instagram.com/Guilherme.Dev/">
+<a href="https://www.instagram.com/orphawaves/">
   <img src="https://img.shields.io/badge/INSTAGRAM-orphawaves-9B6EFF?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=101010" alt="Instagram profile"/>
 </a>
 
-<br/><br/>
+<br/>
+<br/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=8AEA48&center=true&vCenter=true&width=550&lines=LET'S+BUILD+THE+FUTURE.;IDEAS+INTO+REALITY.;CREATIVITY+MEETS+TECHNOLOGY." alt="Animated closing message"/>
 
@@ -389,7 +390,7 @@ The future is something we build.
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8AEA48,50:101010,100:9B6EFF&height=130&section=footer" alt="Creative Future footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8AEA48,50:101010,100:9B6EFF&height=130&section=footer" alt="Creative Future Footer"/>
 
 <sub> · ORPHAWAVES · CREATIVE FUTURE</sub>
 
