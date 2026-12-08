@@ -183,7 +183,7 @@ A social-first food experience exploring the connection between food discovery, 
 
 <img width="1200" height="360" alt="image" src="https://github.com/user-attachments/assets/28067856-c75a-4564-8407-607b49e7d820" />
 
-<img src="https://img.shields.io/badge/FOCUS-PRODUCT%20EXPERIENCE-9B6EFF?style=flat-square&labelColor=101010" alt="Product experience"/>
+<img scr="https://img.shields.io/badge/FOCUS-PRODUCT%20EXPERIENCE-9B6EFF?style=flat-square&labelColor=101010" alt="Product experience"/>
 
 <br/>
 
@@ -212,6 +212,7 @@ A creative project focused on shaping and presenting visual ideas and digital wo
 
 
 <img src="https://img.shields.io/badge/DOMAIN-CREATIVE%20STUDIO-9B6EFF?style=flat-square&labelColor=101010" alt="Creative studio"/>
+
 <img src="https://img.shields.io/badge/FOCUS-DIGITAL%20EXPERIENCES-8AEA48?style=flat-square&labelColor=101010" alt="Digital experiences"/>
 
 <br/>
@@ -239,6 +240,7 @@ A custom-production environment where creative work, digital processes and opera
 
 
 <img src="https://img.shields.io/badge/DOMAIN-CREATIVE%20PRODUCTION-8AEA48?style=flat-square&labelColor=101010" alt="Creative production"/>
+
 <img src="https://img.shields.io/badge/FOCUS-WORKFLOW%20AUTOMATION-9B6EFF?style=flat-square&labelColor=101010" alt="Workflow automation"/>
 
 <br/>
@@ -266,6 +268,7 @@ A marketplace concept connecting customers with local bakeries, coffee and break
 <img width="1200" height="360" alt="image" src="https://github.com/user-attachments/assets/11ae3a11-5c96-4f98-8abd-d0c96fe0eedb" />
 
 <img src="https://img.shields.io/badge/DOMAIN-CREATIVE%20STUDIO-8AEA48?style=flat-square&labelColor=101010" alt="Creative studio"/>
+
 <img src="https://img.shields.io/badge/FOCUS-DIGITAL%20ECOMMERCE-9B6EFF?style=flat-square&labelColor=101010" alt="Product experience"/>
 
 <br/>
@@ -290,6 +293,7 @@ My artistic identity and experimental space for exploring the relationship betwe
 - Music and technology integration.
 
 <img src="https://img.shields.io/badge/DOMAIN-MUSIC%20%26%20ART-8AEA48?style=flat-square&labelColor=101010" alt="Music and art"/>
+
 <img src="https://img.shields.io/badge/FOCUS-CREATIVE%20AI-9B6EFF?style=flat-square&labelColor=101010" alt="Creative AI"/>
 
 ---
