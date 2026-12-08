@@ -146,7 +146,8 @@ Creativity is the direction
 
 <img src="https://img.shields.io/badge/LOVABLE-9B6EFF?style=for-the-badge&labelColor=101010" alt="Lovable"/>
 
-<img src="https://img.shields.io/badge/N8N-AUTOMATION-8AEA48?style=for-the-badge&labelColor=101010" alt="n8n automation"/>
+<img 
+src="https://img.shields.io/badge/N8N-AUTOMATION-8AEA48?style=for-the-badge&labelColor=101010" alt="n8n automation"/>
 
 </div>
 
@@ -215,7 +216,8 @@ A creative project focused on shaping and presenting visual ideas and digital wo
 
 <img src="https://img.shields.io/badge/DOMAIN-CREATIVE%20STUDIO-9B6EFF?style=flat-square&labelColor=101010" alt="Creative studio"/>
 
-<img src="https://img.shields.io/badge/FOCUS-DIGITAL%20EXPERIENCES-8AEA48?style=flat-square&labelColor=101010" alt="Digital experiences"/>
+<img 
+src="https://img.shields.io/badge/FOCUS-DIGITAL%20EXPERIENCES-8AEA48?style=flat-square&labelColor=101010" alt="Digital experiences"/>
 
 <br/>
 
