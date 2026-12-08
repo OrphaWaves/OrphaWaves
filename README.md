@@ -186,7 +186,10 @@ A social-first food experience exploring the connection between food discovery, 
 
 <img width="1200" height="360" alt="image" src="https://github.com/user-attachments/assets/28067856-c75a-4564-8407-607b49e7d820" />
 
-<img scr="https://img.shields.io/badge/FOCUS-PRODUCT%20EXPERIENCES-9B6EFF?style=flat-square&labelColor=101010" alt="Product experience"/>
+<img src="https://img.shields.io/badge/DOMAIN-DIGITAL%20ECOMMERCE-9B6EFF?style=flat-square&labelColor=101010" alt="Creative studio"/>
+
+<img 
+src="https://img.shields.io/badge/FOCUS-EXPERIENCE%20FOODTRUCK-8AEA48?style=flat-square&labelColor=101010" alt="Digital experiences"/>
 
 <br/>
 
