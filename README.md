@@ -143,7 +143,9 @@ Creativity is the direction
 <br/><br/>
 
 <img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-8AEA48?style=for-the-badge&labelColor=101010" alt="Artificial Intelligence"/>
+
 <img src="https://img.shields.io/badge/LOVABLE-9B6EFF?style=for-the-badge&labelColor=101010" alt="Lovable"/>
+
 <img src="https://img.shields.io/badge/N8N-AUTOMATION-8AEA48?style=for-the-badge&labelColor=101010" alt="n8n automation"/>
 
 </div>
@@ -336,7 +338,7 @@ My artistic identity and experimental space for exploring the relationship betwe
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=OrphaWaves&theme=github_dark" width="100%" alt="GitHub overview statistics"/>
 
-<img src="https://img.shields.io/badge/IDENTITY-CREATIVE%20FUTURE-8AEA48?style=for-the-badge&labelColor=101010" alt="Creative Future identity"/>
+<img src="https://img.shields.io/badge/IDENTIFY-CREATIVE%20STUDIO-9B6EFF?style=flat-square&labelColor=101010" alt="Creative studio"/>
 
 </div>
 
