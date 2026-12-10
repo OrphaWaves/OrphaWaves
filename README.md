@@ -168,11 +168,10 @@ src="https://img.shields.io/badge/N8N-AUTOMATION-8AEA48?style=for-the-badge&labe
 <!-- PROJECT 01 / HUG DELIVERY -->
 <div align="center">
 
-###  HUG Delivery
 
 <img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/027fe14b-24e4-413f-9174-3d1365168605" />
 
-
+### HUG DELIVERY
 
 **Social Commerce × Food Delivery**
 
@@ -231,7 +230,7 @@ src="https://img.shields.io/badge/FOCUS-DIGITAL%20EXPERIENCES-8AEA48?style=flat-
   <img <img width="827" height="825" alt="image" src="https://github.com/user-attachments/assets/cebc60bf-30ea-4a4a-b6d8-6c62e968e1dd" />
 
 
-### Patch Lab Custom
+### PATCH LAB COSTUM
 
 **Creative Production × AI Workflows**
 
@@ -259,7 +258,7 @@ A custom-production environment where creative work, digital processes and opera
   <img <img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/dfbc2c9b-df70-4237-87ef-7b0e50943bc6" />
 
 
-### SóCafé Day Morning
+### SÓCAFÉ DAY MORNING
 
 **Local Commerce × Breakfast Ecosystem**
 
@@ -287,7 +286,7 @@ A marketplace concept connecting customers with local bakeries, coffee and break
   <img <img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/dccdf2b8-3ed6-44fd-b54b-ae57b52455f5" />
 
 
-### OrphaWaves Music Project
+### ORPHAWAVES MUSIC PROJECT
 
 **Music × Artificial Intelligence × Identity**
 
