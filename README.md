@@ -259,7 +259,7 @@ A custom-production environment where creative work, digital processes and opera
   <img <img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/dfbc2c9b-df70-4237-87ef-7b0e50943bc6" />
 
 
-### SóCafé
+### SóCafé Day Morning
 
 **Local Commerce × Breakfast Ecosystem**
 
@@ -287,7 +287,7 @@ A marketplace concept connecting customers with local bakeries, coffee and break
   <img <img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/dccdf2b8-3ed6-44fd-b54b-ae57b52455f5" />
 
 
-### OrphaWaves
+### OrphaWaves Music Project
 
 **Music × Artificial Intelligence × Identity**
 
